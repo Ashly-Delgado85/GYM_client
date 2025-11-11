@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="cr.una.gymclient.DashboardController">
+  <top>
+    <ToolBar>
+      <Label text="Cliente Gimnasio" />
+      <Pane HBox.hgrow="ALWAYS"/>
+      <Button text="Ver clases" onAction="#onOpenClasses"/>
+      <Button text="Cupos Clase 10" onAction="#onCheckSpots"/>
+      <Button text="Reservar (mem=1, cls=10)" onAction="#onReserve"/>
+    </ToolBar>
+  </top>
+
+  <center>
+    <VBox spacing="12" alignment="CENTER">
+      <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+      </padding>
+      <Label text="Respuesta REST / Socket:"/>
+      <TextArea fx:id="txtOutput" prefRowCount="12" prefColumnCount="60"/>
+    </VBox>
+  </center>
+</BorderPane>

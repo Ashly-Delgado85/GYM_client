@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="520" prefWidth="920"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="cr.una.gymclient.ui.ClassesController">
+
+  <top>
+    <ToolBar>
+      <Button text="Actualizar" onAction="#onRefresh"/>
+      <Separator orientation="VERTICAL"/>
+      <Button text="Disponibles (REST)" onAction="#onAvailRest"/>
+      <Button text="Tiempo real (Socket)" onAction="#onAvailSocket"/>
+      <Separator orientation="VERTICAL"/>
+      <Label style="-fx-font-weight: bold;" text="  Clases (REST /api/classes)"/>
+    </ToolBar>
+  </top>
+
+  <center>
+    <TableView fx:id="table" prefHeight="400">
+      <columns>
+        <TableColumn fx:id="colId"       prefWidth="70"  text="ID"/>
+        <TableColumn fx:id="colService"  prefWidth="140" text="Servicio"/>
+        <TableColumn fx:id="colTrainer"  prefWidth="160" text="Entrenador"/>
+        <TableColumn fx:id="colRoom"     prefWidth="100" text="Sala"/>
+        <TableColumn fx:id="colCapacity" prefWidth="80"  text="Cupos"/>
+        <TableColumn fx:id="colAvail"    prefWidth="100" text="Disponibles"/>
+        <TableColumn fx:id="colStart"    prefWidth="140" text="Inicio"/>
+        <TableColumn fx:id="colEnd"      prefWidth="160" text="Fin"/>
+        <TableColumn fx:id="colActions"  prefWidth="120" text="Acciones"/>
+      </columns>
+    </TableView>
+  </center>
+
+  <bottom>
+    <Label fx:id="status" style="-fx-padding: 6;"/>
+  </bottom>
+</BorderPane>

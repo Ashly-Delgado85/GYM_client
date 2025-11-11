@@ -1,0 +1,10 @@
+cr\una\gymclient\DashboardController.class
+cr\una\gymclient\dto\ServicePlanDto.class
+cr\una\gymclient\dto\TrainerDto.class
+cr\una\gymclient\ui\ClassesController.class
+cr\una\gymclient\dto\GymClassDto.class
+cr\una\gymclient\net\ApiClient.class
+cr\una\gymclient\net\RealtimeClient.class
+cr\una\gymclient\net\ApiClient$1.class
+cr\una\gymclient\MainApp.class
+cr\una\gymclient\ui\ClassesController$1.class
